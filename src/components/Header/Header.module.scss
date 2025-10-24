@@ -315,3 +315,26 @@
 		grid-area: travel;
 	}
 }
+.SearchFieldContainer {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+	font-size: 14px;
+	color: #312b2b;
+}
+
+.GamesOn {
+    color: var(--color-primary-2);
+    border: 1px solid #787878;
+    width: 197px;
+    height: 51px;
+    text-align: center;
+    padding-top: 11px;
+    font-family: "Jersey 10";
+    font-size: 22px;
+    border-radius: 12px;
+    margin-top: 12px;
+}
+

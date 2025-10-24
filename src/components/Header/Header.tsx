@@ -71,7 +71,10 @@ export default function Header() {
 					})}
 				</nav>
 				<Suspense fallback={null}>
-					<SearchField />
+					<div className='SearchFieldContainer'>
+						<SearchField />
+					<div  className= {s.GamesOn}>Games on the Go</div>
+					</div>					
 				</Suspense>
 			</div>
 		</header>
